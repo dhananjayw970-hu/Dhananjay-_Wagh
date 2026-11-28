@@ -1,15 +1,15 @@
 # Hi, I'm Dhananjay 👋
 
-### Aspiring Data Analyst | SQL | Excel | Power BI | Python
+### Aspiring Data Analyst | MCA Postgraduate | SQL | Excel | Power BI | Python
 
-Welcome to my GitHub profile! I'm a BE graduate passionate about Data Analytics, data visualization, and transforming raw data into meaningful insights.
+Welcome to my GitHub profile! I'm an MCA postgraduate passionate about Data Analytics, Business Intelligence, and transforming raw data into meaningful insights.
 
 ### 🚀 About Me
-- 🎓 BE Graduate in Electrical Engineering
+- 🎓 MCA Postgraduate
 - 📊 Interested in Data Analytics and Business Intelligence
-- 🌱 Currently improving my skills in SQL, Python, Excel, and Power BI
-- 🔍 Enjoy exploring datasets and solving real-world problems
-- 🎯 Looking for entry-level Data Analyst opportunities
+- 🌱 Building skills in SQL, MySQL, Advanced Excel, Power BI, and Python
+- 🔍 Interested in data cleaning, analysis, and visualization
+- 🎯 Seeking entry-level Data Analyst opportunities
 
 ### 🛠️ Technical Skills
 - **SQL:** MySQL, Joins, Subqueries, Aggregations
@@ -17,12 +17,12 @@ Welcome to my GitHub profile! I'm a BE graduate passionate about Data Analytics,
 - **Power BI:** Dashboards, KPIs, Data Visualization
 - **Python:** Basics, Pandas, NumPy, Matplotlib
 
-### 📂 Featured Projects
+### 📂 Projects
 - SQL Data Analysis Projects
-- Excel Data Cleaning and Analysis
+- Excel Data Analysis
 - Power BI Interactive Dashboards
 - Python Exploratory Data Analysis
 
-- Email: [Add your professional email]
-
-**"Turning data into insights, one query at a time!"**
+### 📫 Let's Connect
+- LinkedIn: [[Your LinkedIn URL](https://www.linkedin.com/in/dhananjay-wagh-683232250/)]
+- Email: [dhananjayw970@gmail.com]
